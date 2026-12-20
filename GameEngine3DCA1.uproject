@@ -115,6 +115,10 @@
 				"Linux",
 				"Mac"
 			]
+		},
+		{
+			"Name": "Text3D",
+			"Enabled": true
 		}
 	]
 }
