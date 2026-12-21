@@ -120,5 +120,11 @@
 			"Name": "Text3D",
 			"Enabled": true
 		}
+	],
+	"TargetPlatforms": [
+		"Linux",
+		"Mac",
+		"VisionOS",
+		"Windows"
 	]
 }
